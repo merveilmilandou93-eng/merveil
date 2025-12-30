@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Résultats Examens - République du Congo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+   
+    <h1>Consultation des Résultats</h1>
+
+    <label>Type d'examen</label>
+    <select id="examen">
+        <option value="">-- Choisir --</option>
+        <option>BAC Général</option>
+        <option>BAC Technique</option>
+        <option>BEPC</option>
+        <option>CEPE</option>
+    </select>
+
+    <label>Numéro de matricule</label>
+    <input type="text" id="matricule" placeholder="Ex : BG2024001">
+
+    <button onclick="verifierResultat()">Voir le résultat</button>
+
+    <div id="resultat"></div>
+
+    <!-- BOUTON IMPRIMER -->
+    <button class="print" onclick="imprimer()">🖨️ Imprimer</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
